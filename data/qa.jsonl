@@ -1,0 +1,10 @@
+{"id": "qa1", "question": "What is the capital of France?", "gold_answer": "The capital of France is Paris.", "relevant_doc_ids": ["fr1", "fr2", "fr3"]}
+{"id": "qa2", "question": "On which river is Paris located?", "gold_answer": "Paris sits on the Seine river.", "relevant_doc_ids": ["fr1", "fr2", "fr3"]}
+{"id": "qa3", "question": "What does photosynthesis produce?", "gold_answer": "Photosynthesis produces glucose and oxygen.", "relevant_doc_ids": ["ph1", "ph2", "ph3"]}
+{"id": "qa4", "question": "What do plants need for photosynthesis?", "gold_answer": "Plants need sunlight, water, and carbon dioxide.", "relevant_doc_ids": ["ph1", "ph2", "ph3"]}
+{"id": "qa5", "question": "At what temperature does water boil?", "gold_answer": "Water boils at 100 degrees Celsius.", "relevant_doc_ids": ["wt1", "wt2", "wt3"]}
+{"id": "qa6", "question": "What happens to water at 100 degrees Celsius?", "gold_answer": "At 100 degrees Celsius water turns into steam.", "relevant_doc_ids": ["wt1", "wt2", "wt3"]}
+{"id": "qa7", "question": "Who created the Python programming language?", "gold_answer": "Python was created by Guido van Rossum.", "relevant_doc_ids": ["py1", "py2", "py3"]}
+{"id": "qa8", "question": "Why is Python known for readability?", "gold_answer": "Python is known for its readable, clean syntax.", "relevant_doc_ids": ["py1", "py2", "py3"]}
+{"id": "qa9", "question": "Who was the first person to walk on the Moon?", "gold_answer": "Neil Armstrong was the first person to walk on the Moon.", "relevant_doc_ids": ["mn1", "mn2", "mn3"]}
+{"id": "qa10", "question": "When did Apollo 11 land on the Moon?", "gold_answer": "Apollo 11 landed on the Moon on July 20, 1969.", "relevant_doc_ids": ["mn1", "mn2", "mn3"]}
